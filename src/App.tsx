@@ -13,6 +13,7 @@ import Favorites from "./pages/Favorites";
 import Orders from "./pages/Orders";
 import Cart from "./pages/Cart";
 import NotFound from "./pages/NotFound";
+import PWAInstallPrompt from "@/components/PWAInstallPrompt";
 
 const queryClient = new QueryClient();
 
@@ -22,6 +23,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <PWAInstallPrompt />
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/auth" element={<Auth />} />

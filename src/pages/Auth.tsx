@@ -24,12 +24,12 @@ const Auth = () => {
       });
       navigate("/catalog");
     } else {
-      // Mock registration
+      // Mock registration - redirect to quiz
       toast({
-        title: "Регистрация завершена",
-        description: "Добро пожаловать в Подоконник!",
+        title: "Регистрация начата",
+        description: "Пройдите короткий тест для подбора растений",
       });
-      navigate("/catalog");
+      navigate("/quiz");
     }
   };
 
@@ -41,7 +41,7 @@ const Auth = () => {
       <div className="w-full max-w-md">
         <div className="bg-card rounded-[2rem] p-8 shadow-lg relative">
           <div className="text-center mb-8">
-            <h1 className="text-3xl font-bold text-primary mb-2" style={{ fontFamily: 'Georgia, serif' }}>
+            <h1 className="logo-font text-3xl text-primary mb-2">
               Подоконник
             </h1>
             <p className="text-sm text-muted-foreground">

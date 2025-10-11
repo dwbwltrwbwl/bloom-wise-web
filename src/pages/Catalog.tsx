@@ -1,8 +1,10 @@
 import { useState } from "react";
-import { Search, Menu, Heart, ShoppingCart, User } from "lucide-react";
+import { Search, Heart, ShoppingCart, User } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { LeafDecoration } from "@/components/LeafDecoration";
+import { Footer } from "@/components/Footer";
+import { NavigationMenu } from "@/components/NavigationMenu";
 import { useNavigate } from "react-router-dom";
 import plant1 from "@/assets/plant-1.png";
 import plant2 from "@/assets/plant-2.png";
@@ -22,14 +24,12 @@ const Catalog = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background flex flex-col">
       {/* Header */}
       <header className="bg-card border-b border-border sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-          <button className="text-primary">
-            <Menu size={28} />
-          </button>
-          <h1 className="text-2xl font-bold text-primary" style={{ fontFamily: 'Georgia, serif' }}>
+          <NavigationMenu />
+          <h1 className="logo-font text-2xl text-primary">
             Подоконник
           </h1>
           <div className="flex gap-3">
@@ -113,15 +113,9 @@ const Catalog = () => {
             ))}
           </div>
         </section>
-
-        {/* Footer Info */}
-        <section className="container mx-auto px-4 py-12 text-center">
-          <h3 className="text-xl font-semibold text-foreground mb-4">Получайте</h3>
-          <p className="text-muted-foreground max-w-2xl mx-auto mb-6">
-            советы по уходу за растениями, эксклюзивные предложения и скидку 10% на первый заказ!
-          </p>
-        </section>
       </div>
+
+      <Footer />
     </div>
   );
 };

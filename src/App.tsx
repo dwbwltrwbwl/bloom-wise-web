@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import Auth from "./pages/Auth";
+import PlantQuiz from "./pages/PlantQuiz";
 import Catalog from "./pages/Catalog";
 import PlantDetail from "./pages/PlantDetail";
 import Profile from "./pages/Profile";
@@ -24,6 +25,7 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/auth" element={<Auth />} />
+          <Route path="/quiz" element={<PlantQuiz />} />
           <Route path="/catalog" element={<Catalog />} />
           <Route path="/plant/:id" element={<PlantDetail />} />
           <Route path="/profile" element={<Profile />} />
